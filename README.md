@@ -49,8 +49,23 @@ npm install
 npx playwright test
 ```
 
+To run a specific spec file:
+
+```bash
+npx playwright test "tests/02_first_tests/235_Test_I_PW.spec.ts"
+```
+
 To view the HTML test report:
 
 ```bash
 npx playwright show-report
 ```
+
+## Current project state
+
+This workspace contains Playwright fundamentals examples covering:
+- basic test creation
+- annotations and test structure
+- first running tests
+- multiple contexts and pages
+- Playwright assertions and browser configuration
